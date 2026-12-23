@@ -145,7 +145,8 @@ flowchart LR
 
 ## 🚀 Live Demo
 
-No public demo URL has been provided yet. Add the deployed application link here when it is available.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://fin-track-one-navy.vercel.app/)
+
 
 ---
 
